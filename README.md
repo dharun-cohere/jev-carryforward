@@ -36,9 +36,9 @@ Your session ends, or it gets compacted halfway through. The next one starts fro
 - A rule you set is gone, so it gets broken.
 - A guess from last week is now repeated as a fact.
 
-Every agent you spawn has the same problem, many times a day.
+Every agent you spawn has the same problem, many times a day
 
-## What it looks like
+## What it looks like now 
 
 You save facts as you go:
 
